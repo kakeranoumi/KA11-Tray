@@ -1,0 +1,9 @@
+*.pdb
+*.user
+*.suo
+*.log
+*.tmp
+bin/
+obj/
+.vs/
+*.local
